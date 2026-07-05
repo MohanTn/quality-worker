@@ -1,5 +1,8 @@
 # sonar-lite
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3](https://img.shields.io/badge/python-3-blue.svg)](https://www.python.org/downloads/)
+
 A dependency-free Python 3 CLI that acts as a Claude Code hook helper. Given a changed file path,
 it runs an open-source Sonar-style analyzer for the file's language and prints a compact markdown
 issue report so an agent can self-fix, or exits silently if the file is clean.
@@ -75,3 +78,7 @@ python3 -m unittest discover tests
 
 The test suite mocks `subprocess.run`, so it doesn't require ESLint or the .NET SDK to be
 installed to run.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
