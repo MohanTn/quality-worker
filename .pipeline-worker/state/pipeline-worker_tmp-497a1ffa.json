@@ -1,0 +1,17 @@
+{
+  "branch": "pipeline-worker/tmp-497a1ffa",
+  "targetBranch": "main",
+  "worktreePath": "/tmp/pipeline-worker-5Mu0Ao/worktree",
+  "attempt": 0,
+  "phase": "diff",
+  "startedAt": "2026-07-05T17:22:03.674Z",
+  "updatedAt": "2026-07-05T17:22:03.674Z",
+  "history": [
+    {
+      "at": "2026-07-05T17:22:03.674Z",
+      "phase": "diff",
+      "level": "info",
+      "message": "Created worktree at /tmp/pipeline-worker-5Mu0Ao/worktree (temp branch pipeline-worker/tmp-497a1ffa)"
+    }
+  ]
+}
